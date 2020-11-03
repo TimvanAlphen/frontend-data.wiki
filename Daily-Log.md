@@ -1,0 +1,104 @@
+# Functional Programming Daily Log Tim van Alphen
+
+## 19-10-2020 Kickoff
+
+
+- Volkskrant Lecture about the assignment.
+- Codecamp, Basics javascript
+- First look at dataset.
+
+### 20-10-2020
+
+
+- Lecture: Deliverables
+- Lecture: Recap clock-tech
+- Lecture: Using the terminal
+- Codecamp, Basics javascript & Basics Data Structures
+
+### 21-10-2020
+
+
+- Load Surveydata (from JS file).
+- Extra info about using the terminal and using Gitbook from Danny.
+<br><br> What I need to do:
+- Starting with the cleaning a row of data.
+- Finish CodeCamp.
+- Fix GitHub and use GitHub Guide.
+
+### 22-10-2020
+
+
+- With help from Yesterdays lecture I made a function that takes the "vooropleidingen" from the surveydata and puts it in an array.
+- With help from Fun Fun Function I wrote a filter-function that takes the MBO,s HAVO's or VWO,s out of the "vooropleidingen".
+- With help from Fun Fun Function I wrote a map-function that puts an "=)" behind the MBO's, HAVO's or VWO's.
+- Continued CodeCamp.
+<br><br>What I need to do:
+- Starting with the cleaning a row of data.
+- Verder met CodeCamp.
+- Finish CodeCamp.
+- Clean up Wiki.
+
+### 23-10-2020
+
+
+- Cleaned up my Wiki. Added a Home, Debrief and JS refresh page.
+- Learned how to use Markdown
+
+### 26-10-2020
+
+
+- Lecture about api's and async
+- Used RDW to get insights on possible datasets to use in case
+- Did a brainstormngsession to get new ideas for case.
+- Came up with research question for case.
+- Used map and filter to clean up row of data.
+- Continued Codecamp.
+
+### 27-10-2020
+
+
+- Lecture by Laurens about API fetching
+- Continued cleaning up the surveydata with help from Gijs Laarman.
+- Cleaned up Wiki
+- Continued watching the API fetching lecture.
+
+### 28-10-2020
+
+
+- Added research question, datasets and variables to readme.
+- Continued with the API fetching lecture and coded with the lecture.
+- Lecture about feedback.
+- Giving feedback to Lars and Merlijn.
+- Lecture about formulating research questions and using the wiki.
+- Continued with API lecture.
+
+### 29-10-2020
+
+- Lecture by Serena from the Volkskrant.
+- Continued with API fetching.
+- Gave peerfeedback to Lars
+- Processed peerfeedback from Lars
+- Started sketching idea's
+- Cleaned up Repo
+- Cleaned up Wiki
+
+### 30-10-2020
+
+- Made a simple first sketch for in README.
+- Cleaned up Wiki.
+- Continued with API fetching.
+- Started with the Curran D3 tutorial.
+
+# Frontend data Daily Log Tim van Alphen
+
+### 02-10-2020
+
+- Made a new repository for frontend-data.
+- Continued with the SVG and D3 tutorials by Curran.
+
+### 03-10-2020
+
+- Continued with Curran tutorials, the basics of d3 and creating a barchart.
+- Lecture by Rijk about combining datasets.
+
+
